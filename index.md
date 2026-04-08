@@ -63,13 +63,13 @@ You can at any time:
 - **View** all your data within the App
 - **Edit** your profile and workout data
 - **Delete** your AI memory (Settings → Clear AI memory)
-- **Delete your account** — contact us and we will delete all your data
+- **Delete your account** directly in the App (Settings → Delete account). This immediately and permanently deletes all your data, including: workout history, programs, exercises, calendar entries, AI conversations, AI memory, feedback, and your user profile. This action cannot be undone.
 - **Export your data** — contact us for a data export
 
 ## Data Retention
 
 - Your data is retained as long as your account is active
-- Upon account deletion, all data is permanently removed within 30 days
+- Upon account deletion via the App, all data is permanently and immediately deleted
 
 ## Children's Privacy
 
