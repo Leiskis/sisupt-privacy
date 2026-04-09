@@ -1,6 +1,6 @@
 # Privacy Policy — Sisu Personal Training
 
-**Last updated: April 8, 2026**
+**Last updated: April 9, 2026**
 
 ## Overview
 
@@ -71,6 +71,17 @@ You can at any time:
 - Your data is retained as long as your account is active
 - Upon account deletion via the App, all data is permanently and immediately deleted
 
+## Health Disclaimer
+
+Sisu is a **fitness and wellness application**, not a medical device or healthcare service. The App and Sisu AI provide general training guidance only and are **not a substitute for professional medical advice, diagnosis, or treatment**.
+
+- Sisu AI does not diagnose injuries, conditions, or symptoms
+- If you experience pain, injury, or any health concern, consult a qualified healthcare professional (doctor or physiotherapist) before continuing training
+- The "Injuries & limitations" field is used solely to tailor training recommendations — Sisu AI considers this information when suggesting exercises, but does not provide medical or rehabilitation guidance
+- Always train within your physical capabilities and stop if you feel pain or discomfort
+
+By using Sisu, you acknowledge that you train at your own risk and that the App's recommendations are general fitness guidance, not healthcare advice.
+
 ## Children's Privacy
 
 The App is not intended for children under 13. We do not knowingly collect data from children.
@@ -83,7 +94,3 @@ We may update this policy from time to time. Changes will be posted within the A
 
 For questions about this privacy policy or your data:
 - Email: support@sisupt.org
-
----
-
-*This privacy policy applies to the Sisu — Personal Training iOS application.*
